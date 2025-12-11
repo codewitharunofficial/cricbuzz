@@ -1,0 +1,26 @@
+{
+  "name": "cricbuzz",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "puppeteer": "24.27.0",
+    "puppeteer-core": "^24.32.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^141.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "typescript": "^5.9.3"
+  }
+}
